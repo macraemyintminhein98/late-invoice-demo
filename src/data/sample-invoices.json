@@ -1,0 +1,18 @@
+{
+  "_label": "SAMPLE DATA — fictional clients and amounts for demo purposes only. Not real invoices.",
+  "business": "Northside Electrical & HVAC (SAMPLE)",
+  "asOf": "2026-12-26",
+  "currency": "USD",
+  "invoices": [
+    { "id": "1", "client": "Harbor View Property Mgmt (SAMPLE)", "invoiceNumber": "INV-1041", "amount": 4850.0, "dueDate": "2027-01-09", "status": "open" },
+    { "id": "2", "client": "Maple Street Dental (SAMPLE)", "invoiceNumber": "INV-1038", "amount": 1275.5, "dueDate": "2026-12-24", "status": "open" },
+    { "id": "3", "client": "Riverside Builders LLC (SAMPLE)", "invoiceNumber": "INV-1032", "amount": 9420.0, "dueDate": "2026-12-16", "status": "open" },
+    { "id": "4", "client": "Cedar Ridge HOA (SAMPLE)", "invoiceNumber": "INV-1027", "amount": 2300.0, "dueDate": "2026-12-08", "status": "open" },
+    { "id": "5", "client": "Brightline Retail Group (SAMPLE)", "invoiceNumber": "INV-1019", "amount": 6780.25, "dueDate": "2026-11-20", "status": "open" },
+    { "id": "6", "client": "Oakwood Café (SAMPLE)", "invoiceNumber": "INV-1035", "amount": 640.0, "dueDate": "2026-12-12", "status": "paid" },
+    { "id": "7", "client": "Summit Logistics (SAMPLE)", "invoiceNumber": "INV-1022", "amount": 3150.0, "dueDate": "2026-11-28", "status": "paid" },
+    { "id": "8", "client": "Greenfield Elementary PTA (SAMPLE)", "invoiceNumber": "INV-1044", "amount": 890.0, "dueDate": "2026-12-26", "status": "open" },
+    { "id": "9", "client": "Pinecrest Auto Body (SAMPLE)", "invoiceNumber": "INV-1013", "amount": 5125.0, "dueDate": "2026-10-30", "status": "open" },
+    { "id": "10", "client": "Lakeside Medical Offices (SAMPLE)", "invoiceNumber": "INV-1029", "amount": 7400.0, "dueDate": "2026-12-01", "status": "paid" }
+  ]
+}
